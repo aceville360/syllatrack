@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+**/node_modules
+dist
+pb_data
+.dev-mailbox
+.theme
+.tools
+.npm-cache
+vault
+docs

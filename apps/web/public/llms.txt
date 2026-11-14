@@ -1,0 +1,30 @@
+## Pages
+- [- SyllaTrack`}](/alerts): View curriculum coverage alerts and teaching notifications
+- [- SyllaTrack`}](/attendance): Take the daily attendance register and track learner attendance rates.
+- [- SyllaTrack`}](/students/:id): Individual learner performance and homework record.
+- [- SyllaTrack`}](/students): Student roster with assessment averages and homework completion.
+- [- SyllaTrack`}](/timetable): Weekly timetable for each class, used by lesson pacing and alerts.
+- [$ - SyllaTrack`}](/homework): Track homework assignments and marking progress
+- [$ - SyllaTrack`}](/lesson-log): Track lesson coverage and log teaching activities
+- [$ - SyllaTrack`}](/assessments): Track module assessment results and student performance
+- [Account settings - SyllaTrack](/account): No description available
+- [Analytics - SyllaTrack](/analytics): No description available
+- [Announcements - SyllaTrack](/announcements): No description available
+- [Batch report cards - SyllaTrack](/batchreportcards): No description available
+- [Choose a new password - SyllaTrack](/reset-password): No description available
+- [Curriculum Overview - SyllaTrack](/curriculum-overview): Comprehensive curriculum tracking and alignment overview.
+- [Dashboard - SyllaTrack](/dashboard): Curriculum coverage, homework and assessment health for your school.
+- [Login - SyllaTrack](/login): No description available
+- [Mastery - SyllaTrack](/mastery): No description available
+- [Notifications - SyllaTrack](/notifications): View your latest alerts and notifications
+- [Parent links - SyllaTrack](/parentlinks): No description available
+- [Register Your School - SyllaTrack](/school-signup): No description available
+- [Report card - SyllaTrack](/portal/report-card/:token): No description available
+- [Report cards - SyllaTrack](/reportcards): No description available
+- [Reports - SyllaTrack](/reports): No description available
+- [Reset password - SyllaTrack](/forgot-password): No description available
+- [School Settings - SyllaTrack](/schoolsettings): No description available
+- [Setup Wizard - SyllaTrack](/schoolsetupwizard): No description available
+- [Staff - SyllaTrack](/staff): Invite and manage teachers and heads of department.
+- [SyllaTrack - Curriculum Management for Every School](/home): Intelligent syllabus tracking, AI homework generation, and real-time insights for modern educational institutions.
+- [Verify email - SyllaTrack](/verify-email): No description available
