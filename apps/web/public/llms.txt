@@ -18,13 +18,19 @@
 - [Mastery - SyllaTrack](/mastery): No description available
 - [Notifications - SyllaTrack](/notifications): View your latest alerts and notifications
 - [Parent links - SyllaTrack](/parentlinks): No description available
+- [Parent password reset - SyllaTrack](/parent/forgot-password): No description available
+- [Parent portal - SyllaTrack](/parent): No description available
+- [Parent sign in - SyllaTrack](/parent/login): No description available
+- [Parent sign up - SyllaTrack](/parent/register): No description available
 - [Register Your School - SyllaTrack](/school-signup): No description available
 - [Report card - SyllaTrack](/portal/report-card/:token): No description available
 - [Report cards - SyllaTrack](/reportcards): No description available
 - [Reports - SyllaTrack](/reports): No description available
 - [Reset password - SyllaTrack](/forgot-password): No description available
 - [School Settings - SyllaTrack](/schoolsettings): No description available
+- [Set parent password - SyllaTrack](/parent/reset-password): No description available
 - [Setup Wizard - SyllaTrack](/schoolsetupwizard): No description available
 - [Staff - SyllaTrack](/staff): Invite and manage teachers and heads of department.
 - [SyllaTrack - Curriculum Management for Every School](/home): Intelligent syllabus tracking, AI homework generation, and real-time insights for modern educational institutions.
 - [Verify email - SyllaTrack](/verify-email): No description available
+- [Verify parent email - SyllaTrack](/parent/verify): No description available
